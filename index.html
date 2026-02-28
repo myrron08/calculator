@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top"><strong>Calculator </strong></div>
+
+<div class="calculator">
+ <input type="text" class="calculator-screen" id="screen" disabled>
+ <div class="calculator-keys">
+    <button type="button" class="operator" onclick="appendOp('+')"> + </button>
+    <button type="button" class="operator" onclick="appendOp('-')"> - </button>
+    <button type="button" class="operator" onclick="appendOp('*')"> * </button>
+     <button type="button" class="operator" onclick="appendOp('/')"> / </button>
+    <button type="button" class="operatorNum" onclick="appendNumber('1')"> 1 </button>
+    <button type="button" class="operatorNum" onclick="appendNumber('2')"> 2 </button>
+    <button type="button" class="operatorNum" onclick="appendNumber('3')"> 3 </button>
+    <button type="button" class="operatorNum" onclick="appendNumber('4')"> 4 </button>
+    <button type="button" class="operatorNum" onclick="appendNumber('5')"> 5 </button>
+    <button type="button" class="operatorNum" onclick="appendNumber('6')"> 6 </button>
+    <button type="button" class="operatorNum" onclick="appendNumber('7')"> 7 </button>
+    <button type="button" class="operatorNum" onclick="appendNumber('8')"> 8 </button>
+    <button type="button" class="operatorNum" onclick="appendNumber('9')"> 9 </button>
+    <button type="button" class="operatorNum" onclick="appendNumber('0')"> 0 </button>
+    <button type="button" class="operatorSmo" onclick="rovno('=')"> = </button>
+    <button type="button" class="operatorClear" onclick="clearScreen('')"> C</button>
+ </div>
+</div>
+
+<div class="memory">
+<button id="historyBtn">История</button>
+<div class="memoryDisplay">1231231232112312312312312123213123</div>
+</div>
+
+<button id="light">🌙</button>
+
+        <script src="JS/calculator.js"></script> 
+</body>
+</html>
